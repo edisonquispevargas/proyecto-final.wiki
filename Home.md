@@ -4,4 +4,4 @@ El proyecto que se va a implementar para el curso de programación web como proy
 
 
 ###  URL del hosting:
-     edisonpw.000webhostapp.com
+    https://edisonpw.000webhostapp.com/
