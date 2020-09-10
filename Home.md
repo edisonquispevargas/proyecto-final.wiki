@@ -6,3 +6,4 @@ El proyecto que se va a implementar para el curso de programación web como proy
 
 https://edisonpw.000webhostapp.com/
     
+[Manual de usuario](https://drive.google.com/file/d/1bkkU_XtDOAeIjyCeI9cw5ko1pkPXaiEa/view?usp=sharing)
